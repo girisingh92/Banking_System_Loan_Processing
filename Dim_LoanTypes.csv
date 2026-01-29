@@ -1,0 +1,5 @@
+Loan_Type_ID,Loan_Type,Interest_Rate,Tenure
+1,Home Loan,8.5,240
+2,Personal Loan,12.0,60
+3,Auto Loan,9.2,84
+4,Education Loan,7.5,120
